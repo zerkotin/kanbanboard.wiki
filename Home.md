@@ -1,4 +1,4 @@
-Welcome to the kanbanboard wiki!
+### Welcome to the kanbanboard wiki!
 
 kanbanboard integrates with Redmine and provides a better View and better UI experience.
 
