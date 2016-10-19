@@ -5,13 +5,21 @@ kanbanboard integrates with Redmine and provides a better View and better UI exp
 kanbanboard is based on:
 
 Backbone
+
 Underscode
+
 JQuery
+
 CoffeeScript
+
 NodeJS
+
 Express
+
 Grunt
+
 Browserify
+
 Less
 
 take a look at the wonderful examples of CoffeesScript and Backbone with advanced stylesheets, responsive design without any framework interrupting, and a super lightweight and fast performing application.
