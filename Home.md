@@ -13,5 +13,6 @@ kanbanboard is based on:
 * Grunt
 * Browserify
 * Less
+* FontAwesome
 
 take a look at the wonderful examples of CoffeesScript and Backbone with advanced stylesheets, responsive design without any framework interrupting, and a super lightweight and fast performing application.
