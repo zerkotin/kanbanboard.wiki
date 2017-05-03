@@ -17,5 +17,5 @@ kanbanboard is based on:
 
 take a look at the wonderful examples of CoffeesScript and Backbone with advanced stylesheets, responsive design without any framework interrupting, and a super lightweight and fast performing application.
 
-kanbanboard is built with grunt and includes many grunt modules ad features.
+kanbanboard is built with grunt and includes many grunt modules and features.
 take a look at Gruntfile.coffee for interesting examples...
